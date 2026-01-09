@@ -1,0 +1,19 @@
+body{
+    justify-content: center;
+    justify-self: center;
+    background-color: #367dff;
+}
+img{
+    height: 650px;
+    width: 650px;
+     border-radius: 50px;
+     box-shadow: inset 10px;
+}
+p{
+    margin-left: 50px;
+color: white;
+}
+h1{
+    margin-left: 100px;
+    color: white;
+}
